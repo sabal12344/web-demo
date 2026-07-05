@@ -1,0 +1,310 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5fff3;
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Header */
+
+header{
+    width:100%;
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+
+.navbar{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#2e7d32;
+}
+
+.btn{
+    background:#2e7d32;
+    color:#fff;
+    text-decoration:none;
+    padding:12px 24px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1b5e20;
+}
+
+.btn2{
+    text-decoration:none;
+    color:#2e7d32;
+    border:2px solid #2e7d32;
+    padding:10px 22px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn2:hover{
+    background:#2e7d32;
+    color:white;
+}
+
+/* Hero */
+
+.hero{
+    padding:90px 0;
+}
+
+.hero-content{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.tag{
+    display:inline-block;
+    background:#d8f3dc;
+    color:#2e7d32;
+    padding:8px 18px;
+    border-radius:50px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:55px;
+    color:#1b5e20;
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+/* Features */
+
+.features{
+    padding:80px 0;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+/* Products */
+
+.products{
+    background:#eef8ed;
+    padding:80px 0;
+}
+
+.products h2{
+    text-align:center;
+    margin-bottom:45px;
+    color:#1b5e20;
+    font-size:36px;
+}
+
+.product-grid{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+}
+
+.product img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.product h3{
+    text-align:center;
+    margin:20px 0 10px;
+}
+
+.product p{
+    text-align:center;
+    color:#2e7d32;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+/* About */
+
+.about{
+    padding:80px 0;
+    text-align:center;
+}
+
+.about h2{
+    color:#1b5e20;
+    margin-bottom:20px;
+    font-size:36px;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    color:#555;
+}
+
+/* Contact */
+
+.contact{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.contact h2{
+    margin-bottom:20px;
+    font-size:34px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+.contact .btn{
+    display:inline-block;
+    margin-top:30px;
+    background:white;
+    color:#2e7d32;
+}
+
+/* Footer */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.navbar{
+    flex-direction:column;
+    height:auto;
+    padding:20px 0;
+}
+
+nav{
+    margin:20px 0;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-content{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.product-grid{
+    grid-template-columns:1fr;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+}
